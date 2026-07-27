@@ -1,0 +1,6 @@
+{
+  "name": "AI Video SEO Generator",
+  "description": "Generate high-ranking YouTube, TikTok, and Shorts titles, descriptions, tags, hashtags, timestamps, and thumbnail concepts with Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
